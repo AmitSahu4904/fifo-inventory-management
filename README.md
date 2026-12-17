@@ -6,12 +6,10 @@ A production-structured, event-driven Inventory Management & Costing System buil
 
 ## Live Links & Demo Credentials
 
-> **Update these placeholders with your deployed Render / Vercel URLs after deployment:**
-
-- **Live Frontend (Vercel):** `<YOUR_VERCEL_FRONTEND_URL>`
-- **Live Backend API (Render):** `<YOUR_RENDER_BACKEND_URL>` (`GET /api/health` for status)
+- **Live Frontend (Vercel):** https://fifo-inventory-management.vercel.app/
+- **Live Backend API (Render):** https://fifo-inventory-management.onrender.com (`GET /api/health` for status)
 - **Demo Admin ID:** `admin`
-- **Demo Password:** `<YOUR_ADMIN_PASSWORD>`
+- **Demo Password:** `admin123`
 
 ---
 
