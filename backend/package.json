@@ -1,0 +1,37 @@
+{
+  "name": "fundtec-fifo-backend",
+  "version": "1.0.0",
+  "description": "FIFO Inventory Management System backend (Express, PostgreSQL, KafkaJS)",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "start:prod": "node src/db/migrate.js && node src/db/seed.js && node src/server.js",
+    "migrate": "node src/db/migrate.js",
+    "seed": "node src/db/seed.js",
+    "lint": "eslint src tests",
+    "test": "vitest run",
+    "test:unit": "vitest run tests/unit tests/health.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "kafkajs": "^2.2.4",
+    "pg": "^8.14.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.22.0",
+    "eslint": "^9.22.0",
+    "globals": "^16.0.0",
+    "supertest": "^7.0.0",
+    "vitest": "^3.0.9"
+  }
+}

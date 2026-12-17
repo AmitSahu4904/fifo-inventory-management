@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Environment variables & certificates (keep secrets out of git!)
+.env
+.env.local
+.env.*.local
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Build outputs & caches
+dist/
+build/
+coverage/
+.vite/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json

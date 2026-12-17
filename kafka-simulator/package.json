@@ -1,0 +1,13 @@
+{
+  "name": "fundtec-kafka-simulator",
+  "version": "1.0.0",
+  "description": "Standalone CLI Kafka event producer simulator for FIFO Inventory System",
+  "type": "module",
+  "scripts": {
+    "simulate": "node simulate.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "kafkajs": "^2.2.4"
+  }
+}
