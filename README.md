@@ -40,7 +40,7 @@ A production-structured, event-driven Inventory Management & Costing System buil
        inventory.service.js + fifo.calculator.js
 ```
 
-For full architectural contracts, ERD, and trade-offs, see [ARCHITECTURE.md](./ARCHITECTURE.md) and [PRD.md](./PRD.md).
+For full architectural contracts, ERD, and trade-offs, see [ARCHITECTURE.md](./ARCHITECTURE.md) .
 
 ---
 
